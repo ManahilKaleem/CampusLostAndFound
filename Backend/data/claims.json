@@ -1,0 +1,47 @@
+[
+    {
+        "claimDescription": "Blue reusable water bottle with a black cap. I lost it in the Computer Lab and want to claim it.",
+        "claimId": 1,
+        "claimantDepartment": "IT",
+        "claimantId": "S033",
+        "claimantName": "khadija",
+        "claimantType": "Student",
+        "contactInformation": "Khadija@123",
+        "itemId": 203,
+        "reviewNote": "",
+        "reviewedAt": "2026-12-02T15:29:25",
+        "reviewedBy": "@manahil",
+        "status": "Approved",
+        "submittedAt": "2026-12-02T13:53:18"
+    },
+    {
+        "claimDescription": "blue colour bag",
+        "claimId": 2,
+        "claimantDepartment": "CS",
+        "claimantId": "S026",
+        "claimantName": "kiran",
+        "claimantType": "Student",
+        "contactInformation": "kiran@gmail.com",
+        "itemId": 206,
+        "reviewNote": "",
+        "reviewedAt": "2026-12-02T15:31:58",
+        "reviewedBy": "@manahil",
+        "status": "Rejected",
+        "submittedAt": "2026-12-02T15:31:38"
+    },
+    {
+        "claimDescription": "because my bag is also lost",
+        "claimId": 3,
+        "claimantDepartment": "IT",
+        "claimantId": "S014",
+        "claimantName": "Aqsa",
+        "claimantType": "Student",
+        "contactInformation": "aqsa@gmail.com",
+        "itemId": 205,
+        "reviewNote": "",
+        "reviewedAt": "",
+        "reviewedBy": "",
+        "status": "Pending",
+        "submittedAt": "2026-12-02T19:11:59"
+    }
+]

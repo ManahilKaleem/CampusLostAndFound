@@ -1,0 +1,222 @@
+[
+    {
+        "activityId": 1,
+        "activityType": "ItemAdded",
+        "description": "Added item: Samsung Mobile",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 201,
+        "timestamp": "2026-12-02T11:25:56"
+    },
+    {
+        "activityId": 2,
+        "activityType": "ItemAdded",
+        "description": "Added item: Student ID Card",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 202,
+        "timestamp": "2026-12-02T11:31:07"
+    },
+    {
+        "activityId": 3,
+        "activityType": "ItemAdded",
+        "description": "Added item: Blue Water Bottle",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 203,
+        "timestamp": "2026-12-02T12:35:16"
+    },
+    {
+        "activityId": 4,
+        "activityType": "ItemAdded",
+        "description": "Added item: Mathematics Notebook",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 204,
+        "timestamp": "2026-12-02T12:35:16"
+    },
+    {
+        "activityId": 5,
+        "activityType": "ItemAdded",
+        "description": "Added item: Black Backpack",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T12:35:16"
+    },
+    {
+        "activityId": 6,
+        "activityType": "ItemAdded",
+        "description": "Added item: Test Earphones",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 206,
+        "timestamp": "2026-12-02T12:47:59"
+    },
+    {
+        "activityId": 7,
+        "activityType": "ItemUpdated",
+        "description": "Updated item: Test Earphones",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 206,
+        "timestamp": "2026-12-02T12:49:43"
+    },
+    {
+        "activityId": 8,
+        "activityType": "ClaimSubmitted",
+        "description": "Submitted a claim for item ID 203",
+        "performedBy": "khadija",
+        "performedByRole": "Student",
+        "relatedClaimId": 1,
+        "relatedItemId": 203,
+        "timestamp": "2026-12-02T13:53:18"
+    },
+    {
+        "activityId": 9,
+        "activityType": "ClaimApproved",
+        "description": "Approved claim ID 1",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 1,
+        "relatedItemId": 203,
+        "timestamp": "2026-12-02T15:29:26"
+    },
+    {
+        "activityId": 10,
+        "activityType": "ClaimSubmitted",
+        "description": "Submitted a claim for item ID 206",
+        "performedBy": "kiran",
+        "performedByRole": "Student",
+        "relatedClaimId": 2,
+        "relatedItemId": 206,
+        "timestamp": "2026-12-02T15:31:38"
+    },
+    {
+        "activityId": 11,
+        "activityType": "ClaimRejected",
+        "description": "Rejected claim ID 2",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 2,
+        "relatedItemId": 206,
+        "timestamp": "2026-12-02T15:31:58"
+    },
+    {
+        "activityId": 12,
+        "activityType": "ItemAdded",
+        "description": "Added item: charger",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 207,
+        "timestamp": "2026-12-02T19:01:10"
+    },
+    {
+        "activityId": 13,
+        "activityType": "ItemDeleted",
+        "description": "Deleted item: charger",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 207,
+        "timestamp": "2026-12-02T19:01:18"
+    },
+    {
+        "activityId": 14,
+        "activityType": "ItemUpdated",
+        "description": "Updated item: Black Backpack",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:04:31"
+    },
+    {
+        "activityId": 15,
+        "activityType": "ItemUpdated",
+        "description": "Updated item: Black Backpack",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:04:49"
+    },
+    {
+        "activityId": 16,
+        "activityType": "ItemDeleted",
+        "description": "Deleted item: Black Backpack",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:08:10"
+    },
+    {
+        "activityId": 17,
+        "activityType": "ItemAdded",
+        "description": "Added item: Black Backpack",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 0,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:08:17"
+    },
+    {
+        "activityId": 18,
+        "activityType": "ClaimSubmitted",
+        "description": "Submitted a claim for item ID 205",
+        "performedBy": "Aqsa",
+        "performedByRole": "Student",
+        "relatedClaimId": 3,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:11:59"
+    },
+    {
+        "activityId": 19,
+        "activityType": "ClaimRejected",
+        "description": "Rejected claim ID 3",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 3,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:12:15"
+    },
+    {
+        "activityId": 20,
+        "activityType": "ClaimRejected",
+        "description": "Rejected claim ID 3",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 3,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-02T19:17:26"
+    },
+    {
+        "activityId": 21,
+        "activityType": "ClaimRejected",
+        "description": "Rejected claim ID 3",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 3,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-04T16:58:35"
+    },
+    {
+        "activityId": 22,
+        "activityType": "ClaimApproved",
+        "description": "Approved claim ID 3",
+        "performedBy": "@manahil",
+        "performedByRole": "Admin",
+        "relatedClaimId": 3,
+        "relatedItemId": 205,
+        "timestamp": "2026-12-04T17:17:41"
+    }
+]
