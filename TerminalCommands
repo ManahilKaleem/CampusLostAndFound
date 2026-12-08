@@ -1,0 +1,9 @@
+Backend Server
+cd "C:\Users\USER\OneDrive\Desktop\CampusLostAndFound\Backend"
+g++ -std=c++17 -Wall -Wextra main.cpp LinkedList.cpp Queue.cpp Stack.cpp Persistence.cpp Security.cpp AuthManager.cpp ActivityManager.cpp ItemManager.cpp ClaimManager.cpp UndoManager.cpp ApiServer.cpp -o CampusLostAndFound.exe -lws2_32 -lbcrypt
+.\CampusLostAndFound.exe
+http://127.0.0.1:8080
+Frontend Server
+cd "C:\Users\USER\OneDrive\Desktop\CampusLostAndFound\Frontend"
+npm run dev
+http://localhost:8081

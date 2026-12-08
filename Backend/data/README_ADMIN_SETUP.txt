@@ -1,0 +1,1 @@
+The original admins.json was intentionally excluded from this shareable ZIP because it contained an administrator email and password hash/salt. Keep your private local admins.json outside public repositories and deployment artifacts. For a hosted deployment, create a fresh administrator credential using the project's supported setup process; never reuse the old credential.
